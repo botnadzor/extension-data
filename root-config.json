@@ -1,6 +1,6 @@
 {
     "extensionVersionRange": "*",
-    "generatedAt": "2026-12-05T17:30:49Z",
+    "generatedAt": "2026-12-05T18:00:51Z",
     "remoteSystemLookup": {
         "dynamicApi": {
             "aliasLookup": {
@@ -27,7 +27,7 @@
             },
             "listLookup": {
                 "accounts": {
-                    "generatedAt": "2026-12-05T17:30:15Z",
+                    "generatedAt": "2026-12-05T18:00:17Z",
                     "itemCount": 622378
                 },
                 "announcements": {
